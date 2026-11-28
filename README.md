@@ -1,138 +1,166 @@
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E40AF,100:0284C7&height=220&section=header&text=Prasad%20Sawant&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Business%20Analytics%20%7C%20AI%20%7C%20Automation&descAlignY=60" alt="Prasad Sawant" />MBA Business Analytics ’27 @ NMIMS | Dean’s List Awardee | 3+ Years of Professional Experience
+Ex-Vistra · Former Summer Intern at Tata Play Fiber · Business Intelligence, AI & Automation
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1500&color=38BDF8&center=true&vCenter=true&width=750&lines=Turning+Data+into+Business+Impact;Building+AI-Powered+Business+Solutions;Business+Intelligence+%7C+Data+Engineering+%7C+Automation" alt="Professional interests" />
+
+
+
+</div>About Me
+I am pursuing an MBA in Business Analytics at NMIMS Mumbai, with a background in mechanical engineering and over three years of professional experience. I combine business understanding with data engineering, artificial intelligence, business intelligence and process automation to solve practical problems.
+
+At Tata Play Fiber, I built QueryMind, a natural-language-to-SQL chatbot, and optimized query response times through caching and LLM benchmarking. Previously, at Vistra and Aspri Spirits, I worked on global workforce analytics, payroll integration, sales reporting and automation.
+
+My focus is on translating complex data into actionable insights and building technology-enabled solutions with measurable business value.
+Business Impact
+<table>
+<tr><td align="center"><h2>900+</h2>Annual hours saved through automation</td><td align="center"><h2>98%</h2>Query response time reduction</td><td align="center"><h2>47</h2>Countries covered by payroll integration</td></tr>
+<tr><td align="center"><h2>45,286</h2>Sample subscriber records tested</td><td align="center"><h2>13</h2>Monthly HR reports automated</td><td align="center"><h2>8</h2>HR dashboards delivered with team</td></tr>
+</table>Professional Experience
+Tata Play Fiber — Summer Intern
+March 2026 – June 2026 | Mumbai
+- Built QueryMind, a Python/SQL natural-language-to-SQL chatbot using Flask and DuckDB, tested on a 45,286-row sample subscriber dataset.
+- Reduced query response time by 98%, from 60–90 seconds to under one second through a cached-query layer; benchmarked five LLMs for speed and accuracy.
+- Engineered a schema-agnostic Python/SQL pipeline using Pandas and DuckDB to ingest Excel/CSV data into Parquet.
+- Automated sentiment and quality scoring across 100 chat transcripts using VADER and TextBlob, replacing manual review.
+- Identified a 68% unresolved-outcome rate in 100 test chat transcripts and recommended operator coaching through an Excel report.
+Vistra — People Analyst
+January 2023 – June 2025 | Mumbai
+- Automated 13 monthly HR reports using Power Query and Python, saving 300+ hours annually.
+- Contributed to building and deploying eight Power BI HR dashboards for global teams.
+- Co-developed payroll consolidation middleware covering 47 countries, reducing manual effort by 600+ hours annually.
+- Delivered workforce insights on attrition, exit trends and headcount for strategic planning.
+Aspri Spirits — Management Information System Executive
+June 2022 – January 2023 | Mumbai
+- Managed daily and weekly sales reporting for Western India.
+- Developed Python automation to standardize distributor reports.
+- Created interactive dashboards to monitor sales KPIs across locations and salespeople.
+- Conducted RFM customer segmentation for targeted marketing initiatives.
+Aspri Spirits — Management Information System Intern
+March 2022 – June 2022 | Mumbai
+- Automated distributor-to-company report conversions and supported sales and operations reporting across Western India.
+- Collaborated with team members to improve reporting processes and data accuracy.
+Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top"><h3>Dealer360</h3><b>Dealership intelligence</b><p>Decision-support prototype assessing financial, commercial, operational, customer and workforce health.</p><code>TypeScript</code><br/><br/><a href="https://github.com/prasadpsawantsawant88-ctrl/Dealer360">Source code</a> · <a href="https://dealer360-jet.vercel.app">Live demo</a></td>
+<td width="50%" valign="top"><h3>Menues</h3><b>Restaurant digital transformation</b><p>QR-based waitlists, digital menus, pre-ordering and kitchen coordination.</p><code>JavaScript</code><br/><br/><a href="https://github.com/prasadpsawantsawant88-ctrl/Menues">Source code</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>DataTalk</h3><b>Conversational analytics</b><p>Natural-language interaction with structured data using PandasAI.</p><code>TypeScript</code><br/><br/><a href="https://github.com/prasadpsawantsawant88-ctrl/DataTalk">Source code</a></td>
+<td width="50%" valign="top"><h3>Nexus-CRM</h3><b>CRM automation</b><p>Customer engagement through email and WhatsApp automation.</p><code>TypeScript</code><br/><br/><a href="https://github.com/prasadpsawantsawant88-ctrl/Nexus-CRM">Source code</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>Prep-Desk</h3><b>AI interview preparation</b><p>AI-powered interview preparation application.</p><code>TypeScript</code><br/><br/><a href="https://github.com/prasadpsawantsawant88-ctrl/Prep-Desk">Source code</a> · <a href="https://prep-desk-livid.vercel.app">Live demo</a></td>
+<td width="50%" valign="top"><h3>Option-Analysis</h3><b>Quantitative finance</b><p>Analysis of options trading strategies.</p><code>TypeScript</code><br/><br/><a href="https://github.com/prasadpsawantsawant88-ctrl/Option-Analysis">Source code</a></td>
+</tr>
+</table>Live Application Showcase
+Project	Website
+chronograph-scroll-site	Launch
+Dealer360	Launch
+Oddly-Satisfying	Launch
+Prep-Desk	Launch
+Read-Lite	Launch
+Sudoku	Launch
+Water-Quality	Launch
+
+
+Project Directory
+<details>
+<summary><b>AI & Generative AI</b></summary>Repository	Description	Primary language
+AuraStudio	Create Professional Headshots using Gemini	TypeScript
+CareerAI	Interview Prep app powered by AI	TypeScript
+CareerAI-Studio	Interview Prep app powered by AI	TypeScript
+DataTalk	Use PandasAi to talk to structured data	TypeScript
+EduScan	Facial recognition attendance	TypeScript
+Prep-Desk	An interview preperation app power by AI	TypeScript
+
+
+</details><details>
+<summary><b>Business Analytics & Digital Transformation</b></summary>Repository	Description	Primary language
+CRM-Agent	CRM application project	TypeScript
+Dealer360	App to support car dealership	TypeScript
+Menues	Locally hosted demo for restaurant digital transformation	JavaScript
+Nexus-CRM	A CRM app to automate email and whatsapp message	TypeScript
+SalesPulse	Help sales associates with refining their pitch	TypeScript
+Water-Quality	A tool to analyse water quality of USA lakes	JavaScript
+
+
+</details><details>
+<summary><b>Quantitative Finance</b></summary>Repository	Description	Primary language
+Option-Analysis	Analysis of option stratergies	TypeScript
+
+
+</details><details>
+<summary><b>Web & Creative Experiences</b></summary>Repository	Description	Primary language
+chronograph-scroll-site	A scroll animated website	TypeScript
+Oddly-Satisfying	Oddly satisfying visuals	TypeScript
+Read-Lite	Blog/Journal to share projects and ideas	TypeScript
+Vibe-Paper	To make wallpapers	Not specified
+
+
+</details><details>
+<summary><b>Mobile Applications & Games</b></summary>Repository	Description	Primary language
+Laser-Tag	Laser Tag Android Game	Kotlin
+Smart-Meal-Prep-Planner	A mobile app for a Smart Meal Prep Planner that lets users visually schedule their weekly meals and automatically generates a grocery list sorted by supermarket aisle.	TypeScript
+Sudoku	New sudoku game with difficulty	Kotlin
+Tic-tac-toe	New type of tic tac toe	TypeScript
+
+
+</details>Applied Analytics & Research
+Project	Approach
+ANNADATA	Precision agriculture using CNNs, Grad-CAM, yield prediction and crop recommendation
+Diabetes Risk Prediction	XGBoost, imbalanced classification, threshold optimization and fairness evaluation
+Financial Time-Series Modelling	ARIMA, VAR, cointegration and error correction models
+Housing Price Analysis	ANOVA, hypothesis testing and regression
+PhishingWithCDSL	Interactive cybersecurity awareness prototype
+Quantitative Market Research	Strategy backtesting and volatility analysis
+
+
+Technical Skills
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=007ACC&height=200&section=header&text=Prasad%20Sawant&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%" />
-  
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=007ACC&center=true&vCenter=true&width=600&lines=MBA+Business+Analytics+%40+NMIMS+Mumbai;Ex-People+%26+Organization+Analytics+%40+Vistra;Python+%7C+SQL+%7C+Power+BI+%7C+MongoDB+%7C+VBA;Automation+Saved+900%2B+Hours+Annually" alt="Typing SVG" />
-  </a>
+<img src="https://skillicons.dev/icons?i=python,ts,js,kotlin,flask,pytorch,mysql,mongodb,git,github,vscode,vercel&perline=6" alt="Technology icons" />
+</div>Domain	Tools & capabilities
+Programming & databases	Python, SQL, TypeScript, JavaScript, Kotlin, VBA, DuckDB, MongoDB
+AI & machine learning	LLM benchmarking, NL-to-SQL, Gemini, PandasAI, PyTorch, scikit-learn, XGBoost
+Data engineering	Pandas, Parquet, Power Query, Excel/CSV ingestion, data cleaning, caching
+NLP & text analytics	VADER, TextBlob, sentiment analysis, quality scoring
+Business intelligence	Power BI, DAX, Excel, exploratory data analysis, KPI dashboards
+Development & deployment	Flask, Streamlit, Git, GitHub Actions, Vercel, Jupyter
+Business analytics	RFM segmentation, workforce analytics, sales analytics, decision support
 
-  <br/>
 
-  <a href="https://www.linkedin.com/in/prasadpsawant/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:prasad.psawant.sawant88@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/prasadpsawant88-ctrl/" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=prasadpsawant88-ctrl&color=007ACC&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-</div>
+Education
+Qualification	Institution	Duration
+MBA — Business Analytics	NMIMS, School of Business Management	June 2025 – June 2027
+B.E. — Mechanical Engineering	G. V. Acharya	2015 – 2019
 
-<br/>
 
+Awards & Recognition
+- Dean’s List Award — NMIMS
+- Above & Beyond Award (2x) — Vistra
+- Service Excellence Award (2x) — Vistra
+Leadership & Campus Engagement
+Mantavya, SBM NMIMS — Junior Committee Member
+July 2025 – March 2026
+- Planned and executed 7+ events with a cumulative footfall of 900+ participants.
+- Designed 20+ event creatives and assisted in 6+ sponsorship drives.
+Certifications
+<details>
+<summary>View certifications</summary>- Google Ads for Beginners: Master Essentials & Fundamentals
+- SQLServer for Beginners: Database Design & CRUD Operations
+- Foundations of Project Management
+- Introduction to Python
+- AI Essentials
+</details>Languages
+English — Full professional proficiency · Marathi — Native or bilingual proficiency · Hindi — Full professional proficiency
+GitHub Analytics
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=prasadpsawant88-ctrl&theme=onedark&column=6&margin-w=10&margin-h=10&no-bg=true" alt="GitHub Trophies" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=prasadpsawantsawant88-ctrl&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadpsawantsawant88-ctrl&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+<img width="75%" src="https://streak-stats.demolab.com?user=prasadpsawantsawant88-ctrl&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=prasadpsawantsawant88-ctrl&theme=github-dark&hide_border=true&area=true" alt="Activity graph" />
+</div><div align="center">Let's Connect
+Business-first thinking. Data-driven decisions. Technology-enabled solutions.
+
+LinkedIn · Email · Project Journal · All Repositories
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E40AF,100:0284C7&height=110&section=footer" alt="Footer" />
 </div>
-
----
-
-## 📌 About Me
-
-Data Analytics professional with **35+ months of corporate experience** across HR Analytics, Sales MIS, and Workflow Automation. Currently pursuing an **MBA in Business Analytics at NMIMS Mumbai**. Skilled in transforming complex datasets into actionable insights using Python, SQL, Power BI, and Statistical Inference.
-
-- 🎓 **Education**: MBA in Business Analytics (NMIMS, 2025-27) | B.E. Mechanical Engineering (7.75/10)
-- 💼 **Experience**: Associate - People & Org Analytics @ **Vistra** | MIS Executive @ **Aspri Spirits**
-- 📍 **Location**: Mumbai, Maharashtra, India
-- 🎯 **Domain Expertise**: HR & People Analytics, Payroll Middleware, Sales MIS & RFM Customer Segmentation
-- 📬 **Contact**: [prasad.psawant.sawant88@gmail.com](mailto:prasad.psawant.sawant88@gmail.com)
-
----
-
-## 🛠️ Tech Stack & Skills
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,postgres,mongodb,powerbi,excel,git,github,vscode,bash,py&theme=dark" alt="Skillicons Grid" />
-  </a>
-</p>
-
-### Languages & Querying
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/VBA-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="VBA" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
-
-### Business Intelligence & Analytics
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Power_Query-008080?style=for-the-badge&logo=microsoft&logoColor=white" alt="Power Query" />
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Statistical_Analysis-00599C?style=for-the-badge&logo=google&logoColor=white" alt="Statistical Analysis" />
-</p>
-
-### Data Science & Libraries
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
----
-
-## 💼 Work Experience & Business Impact
-
-### 🔹 **Associate - People & Organization Analytics** | Vistra
-*Jan 2023 – Jun 2025 (30 months)*
-- ⚡ **Saved 300+ hours annually** by automating 13 monthly HR reporting suites using Power Query and Python.
-- 📊 Built and deployed **8 global HR metric dashboards in Power BI** for headcount, attrition, and strategic workforce planning.
-- 🌍 **Saved 600+ hours annually** by architecting payroll consolidation middleware for multi-country payroll files across 47 countries.
-
-### 🔹 **MIS Executive** | Aspri Spirits
-*Jun 2022 – Jan 2023 (8 months)*
-- 📈 Streamlined regional sales reporting across Western India with automated Python workflows, drastically cutting turnaround times.
-- 🎯 Conducted **RFM (Recency, Frequency, Monetary) analysis** to segment B2B customers and optimize targeted marketing campaigns.
-
----
-
-## 🚀 Featured Projects & Repositories
-
-### 📁 [Event Management Database System](https://github.com/prasadpsawant88-ctrl/event-management-db)
-**Domain**: `Database Systems` | **Tech**: `SQL` `MongoDB` `MySQL`
-- Architected a relational database schema with 10+ normalized tables, foreign key constraints, and subquery aggregations.
-- Implemented CRUD pipelines using MongoDB for dynamic event registration and real-time operational analytics.
-
-### 📁 [Housing Price Statistical Inference & Modeling](https://github.com/prasadpsawant88-ctrl/housing-price-statistical-analysis)
-**Domain**: `Statistical Analysis & ML` | **Tech**: `Python` `Pandas` `ANOVA` `Linear Regression`
-- Conducted hypothesis testing (Chi-square, ANOVA) and built multiple linear regression models to analyze key factors driving housing market valuations.
-
-### 📁 [Plant-Based Beverage Go-To-Market Strategy](https://github.com/prasadpsawant88-ctrl/gtm-market-segmentation)
-**Domain**: `Marketing Analytics` | **Tech**: `Power BI` `Excel` `RFM Analysis`
-- Analyzed consumer demand and competitive landscapes for a novel plant-based Sattu drink, delivering customer segmentation and pricing models.
-
----
-
-## 🏅 Honors, Certifications & Leadership
-
-- 🏆 **Above & Beyond Award** & 2x **Game Changer Award** @ Vistra
-- 📜 **KPMG & BIA** Data Science and Business Analytics Certification
-- 📜 **Data Science Toolbox** – Johns Hopkins University (Coursera)
-- 📜 **SAS Environment Certification** – Vistra Skillsoft
-- 📌 **Junior Member @ Mantavya (NMIMS)** – Led execution for 7+ flagship campus events with 900+ participants.
-
----
-
-## 📊 GitHub Analytics & Streak Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prasadpsawant88-ctrl&show_icons=true&theme=radical&count_private=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadpsawant88-ctrl&layout=compact&theme=radical&hide=html,css" alt="Top Languages" height="165" />
-  <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prasadpsawant88-ctrl&theme=radical" alt="GitHub Streak" height="165" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake Animation" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <p>⚡ <i>Open for Business Analytics, Data Science, and HR Analytics opportunities. Feel free to connect!</i></p>
-</div>
-"# prasadpsawantsawant88-ctrl" 
