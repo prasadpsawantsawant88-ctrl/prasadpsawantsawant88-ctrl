@@ -176,13 +176,7 @@ Certifications
 - AI Essentials
 </details>Languages
 English — Full professional proficiency · Marathi — Native or bilingual proficiency · Hindi — Full professional proficiency
-GitHub Analytics
-<div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=prasadpsawantsawant88-ctrl&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadpsawantsawant88-ctrl&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-<img width="75%" src="https://streak-stats.demolab.com?user=prasadpsawantsawant88-ctrl&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=prasadpsawantsawant88-ctrl&theme=github-dark&hide_border=true&area=true" alt="Activity graph" />
-</div>Let's Connect
+Let's Connect
 Business-first thinking. Data-driven decisions. Technology-enabled solutions.
 
 LinkedIn · Email · Project Journal · All Repositories
