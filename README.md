@@ -1,20 +1,21 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E40AF,100:0284C7&height=220&section=header&text=Prasad%20Sawant&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Business%20Analytics%20%7C%20AI%20%7C%20Automation&descAlignY=60" alt="Prasad Sawant" />MBA Business Analytics ’27 @ NMIMS | Dean’s List Awardee | 3+ Years of Professional Experience
-Ex-Vistra · Former Summer Intern at Tata Play Fiber · Business Intelligence, AI & Automation
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1500&color=38BDF8&center=true&vCenter=true&width=750&lines=Turning+Data+into+Business+Impact;Building+AI-Powered+Business+Solutions;Business+Intelligence+%7C+Data+Engineering+%7C+Automation" alt="Professional interests" />
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E40AF,100:0284C7&height=220&section=header&text=Prasad%20Sawant&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Business%20Analytics%20%7C%20AI%20%7C%20Automation&descAlignY=60" alt="Prasad Sawant" /><h3>MBA Business Analytics ’27 @ NMIMS | Dean’s List Awardee | 3+ Years of Professional Experience</h3><p><strong>Ex-Vistra · Former Summer Intern at Tata Play Fiber · Business Intelligence, AI &amp; Automation</strong></p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1500&color=38BDF8&center=true&vCenter=true&width=750&lines=Turning+Data+into+Business+Impact;Building+AI-Powered+Business+Solutions;Business+Intelligence+%7C+Data+Engineering+%7C+Automation" alt="Professional interests" /></div>
 
 
 
-</div>About Me
+About Me
 I am pursuing an MBA in Business Analytics at NMIMS Mumbai, with a background in mechanical engineering and over three years of professional experience. I combine business understanding with data engineering, artificial intelligence, business intelligence and process automation to solve practical problems.
 
 At Tata Play Fiber, I built QueryMind, a natural-language-to-SQL chatbot, and optimized query response times through caching and LLM benchmarking. Previously, at Vistra and Aspri Spirits, I worked on global workforce analytics, payroll integration, sales reporting and automation.
 
 My focus is on translating complex data into actionable insights and building technology-enabled solutions with measurable business value.
 Business Impact
-<table>
-<tr><td align="center"><h2>900+</h2>Annual hours saved through automation</td><td align="center"><h2>98%</h2>Query response time reduction</td><td align="center"><h2>47</h2>Countries covered by payroll integration</td></tr>
-<tr><td align="center"><h2>45,286</h2>Sample subscriber records tested</td><td align="center"><h2>13</h2>Monthly HR reports automated</td><td align="center"><h2>8</h2>HR dashboards delivered with team</td></tr>
-</table>Professional Experience
+900+ hours	98%	47 countries
+Annual hours saved through automation	Query response time reduction	Payroll integration coverage
+45,286 records	13 reports	8 dashboards
+Sample subscriber records tested	Monthly HR reports automated	HR dashboards delivered with team
+
+
+Professional Experience
 Tata Play Fiber — Summer Intern
 March 2026 – June 2026 | Mumbai
 - Built QueryMind, a Python/SQL natural-language-to-SQL chatbot using Flask and DuckDB, tested on a 45,286-row sample subscriber dataset.
@@ -39,20 +40,43 @@ March 2022 – June 2022 | Mumbai
 - Automated distributor-to-company report conversions and supported sales and operations reporting across Western India.
 - Collaborated with team members to improve reporting processes and data accuracy.
 Featured Projects
-<table>
-<tr>
-<td width="50%" valign="top"><h3>Dealer360</h3><b>Dealership intelligence</b><p>Decision-support prototype assessing financial, commercial, operational, customer and workforce health.</p><code>TypeScript</code><br/><br/><a href="https://github.com/prasadpsawantsawant88-ctrl/Dealer360">Source code</a> · <a href="https://dealer360-jet.vercel.app">Live demo</a></td>
-<td width="50%" valign="top"><h3>Menues</h3><b>Restaurant digital transformation</b><p>QR-based waitlists, digital menus, pre-ordering and kitchen coordination.</p><code>JavaScript</code><br/><br/><a href="https://github.com/prasadpsawantsawant88-ctrl/Menues">Source code</a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3>DataTalk</h3><b>Conversational analytics</b><p>Natural-language interaction with structured data using PandasAI.</p><code>TypeScript</code><br/><br/><a href="https://github.com/prasadpsawantsawant88-ctrl/DataTalk">Source code</a></td>
-<td width="50%" valign="top"><h3>Nexus-CRM</h3><b>CRM automation</b><p>Customer engagement through email and WhatsApp automation.</p><code>TypeScript</code><br/><br/><a href="https://github.com/prasadpsawantsawant88-ctrl/Nexus-CRM">Source code</a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3>Prep-Desk</h3><b>AI interview preparation</b><p>AI-powered interview preparation application.</p><code>TypeScript</code><br/><br/><a href="https://github.com/prasadpsawantsawant88-ctrl/Prep-Desk">Source code</a> · <a href="https://prep-desk-livid.vercel.app">Live demo</a></td>
-<td width="50%" valign="top"><h3>Option-Analysis</h3><b>Quantitative finance</b><p>Analysis of options trading strategies.</p><code>TypeScript</code><br/><br/><a href="https://github.com/prasadpsawantsawant88-ctrl/Option-Analysis">Source code</a></td>
-</tr>
-</table>Live Application Showcase
+Dealer360
+Dealership intelligence · TypeScript
+
+Decision-support prototype assessing financial, commercial, operational, customer and workforce health.
+
+Source code · Live demo
+Menues
+Restaurant digital transformation · JavaScript
+
+QR-based waitlists, digital menus, pre-ordering and kitchen coordination.
+
+Source code
+DataTalk
+Conversational analytics · TypeScript
+
+Natural-language interaction with structured data using PandasAI.
+
+Source code
+Nexus-CRM
+CRM automation · TypeScript
+
+Customer engagement through email and WhatsApp automation.
+
+Source code
+Prep-Desk
+AI interview preparation · TypeScript
+
+AI-powered interview preparation application.
+
+Source code · Live demo
+Option-Analysis
+Quantitative finance · TypeScript
+
+Analysis of options trading strategies.
+
+Source code
+Live Application Showcase
 Project	Website
 chronograph-scroll-site	Launch
 Dealer360	Launch
@@ -158,9 +182,8 @@ GitHub Analytics
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadpsawantsawant88-ctrl&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 <img width="75%" src="https://streak-stats.demolab.com?user=prasadpsawantsawant88-ctrl&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=prasadpsawantsawant88-ctrl&theme=github-dark&hide_border=true&area=true" alt="Activity graph" />
-</div><div align="center">Let's Connect
+</div>Let's Connect
 Business-first thinking. Data-driven decisions. Technology-enabled solutions.
 
 LinkedIn · Email · Project Journal · All Repositories
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E40AF,100:0284C7&height=110&section=footer" alt="Footer" />
-</div>
