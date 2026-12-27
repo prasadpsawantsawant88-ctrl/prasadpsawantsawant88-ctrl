@@ -1,15 +1,17 @@
-# Prasad Sawant
+# Hi, I’m Prasad Sawant 👋
 
 **Business analytics · Automation · Applied AI**  
 MBA in Business Analytics, NMIMS Mumbai ’27 · Dean’s List
 
 [LinkedIn](https://www.linkedin.com/in/prasadpsawant/) · [Email](mailto:prasad.psawant.sawant88@gmail.com) · [All Repositories](https://github.com/prasadpsawantsawant88-ctrl?tab=repositories)
 
-I started in sales reporting at Aspri Spirits, writing Python scripts to turn distributor spreadsheets into one consistent format. Today I build tools that help teams spend less time preparing reports and more time investigating what changed.
+Give me the same spreadsheet twice and I’ll start wondering if Python can handle the third one.
 
-At **Vistra**, I automated 13 monthly HR reports and co-developed a payroll tool for 47 countries. Together, those projects saved **900+ hours a year**. At **Tata Play Fiber**, I built QueryMind so people could ask questions in plain English. Caching cut response times for repeat queries from **60–90 seconds to under a second** in testing.
+That habit started at **Aspri Spirits**, where I wrote scripts to standardise distributor reports. At **Vistra**, I automated 13 monthly HR reports and helped build a payroll tool for 47 countries. Together, those projects saved **900+ hours a year**.
 
-## Selected projects
+During my internship at **Tata Play Fiber**, I built QueryMind so people could ask questions in plain English. In tests, caching brought repeat queries down from **60–90 seconds to under a second**.
+
+## What I’ve been building
 
 | Project | What you can do |
 | --- | --- |
@@ -18,7 +20,7 @@ At **Vistra**, I automated 13 monthly HR reports and co-developed a payroll tool
 | **[Backtesting Studio](https://github.com/prasadpsawantsawant88-ctrl/backtesting_studio)** | Test a trading rule on historical Indian stock prices, scan for new signals and review tracked positions after market close. |
 | **[Menues](https://github.com/prasadpsawantsawant88-ctrl/Menues)** | Pre-order while waiting for a table. The kitchen uses the estimated seating time to decide when to start each dish. |
 
-**For a quick tour**, open the Dealer360 demo and follow a dealer from *Priority Queue* to *Diagnosis* and *Action Plan*. The prototype uses sample data.
+**Curious where to start?** Try the Dealer360 demo. Pick a dealer in *Priority Queue*, check *Diagnosis* and decide what you’d tackle first. The data is fictional.
 
 <details>
 <summary><strong>More projects by topic</strong></summary>
@@ -33,7 +35,13 @@ At **Vistra**, I automated 13 monthly HR reports and co-developed a payroll tool
 
 </details>
 
-## How I work
+<p align="center">
+  <img src="https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/prasadpsawantsawant88-ctrl/main/assets/automation.jpg" width="620" alt="An office cat calmly doing a five-minute task, then gleefully spending three hours automating it." />
+  <br />
+  <em>By run 37, I’m officially saving time.</em>
+</p>
+
+## Tools I use
 
 - **Reporting and automation** — Python, SQL, Excel, Power Query, Power BI and DAX
 - **Data pipelines and apps** — pandas, DuckDB, Parquet, Flask, Streamlit and TypeScript
