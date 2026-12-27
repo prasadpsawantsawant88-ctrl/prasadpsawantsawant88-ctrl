@@ -36,9 +36,9 @@ During my internship at **Tata Play Fiber**, I built QueryMind so people could a
 </details>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/prasadpsawantsawant88-ctrl/main/assets/automation.jpg" width="620" alt="An office cat calmly doing a five-minute task, then gleefully spending three hours automating it." />
+  <img src="https://raw.githubusercontent.com/prasadpsawantsawant88-ctrl/prasadpsawantsawant88-ctrl/main/assets/automation.webp" width="360" alt="Drake rejects spending 10 minutes on a manual task and approves spending 10 hours writing code to automate it." />
   <br />
-  <em>By run 37, I’m officially saving time.</em>
+  <em>By run 61, I’m officially saving time.</em>
 </p>
 
 ## Tools I use
